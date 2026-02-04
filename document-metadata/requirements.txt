@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+motor
+pydantic
+python-dotenv
+
+# declaro las dependencias de payton que necesito para el proyecto
